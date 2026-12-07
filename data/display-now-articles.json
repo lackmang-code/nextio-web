@@ -1,36 +1,36 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "_note": "디플(04_Display_Now) 소관 파일. 홍보팀은 index.html 렌더링만 담당한다. 최대 5편.",
   "articles": [
     {
-      "title": "삼성이 최대주주가 된 ams OSRAM은 어떤 회사인가?",
-      "url": "https://display-now.nextio.ai.kr/article/2026-12-01-ams-osram-samsung-display",
+      "title": "디스플레이 없는 삼성 AI 안경 출시",
+      "url": "https://display-now.nextio.ai.kr/article/2026-12-08-samsung-ai-glasses-no-display",
       "section": "이슈",
-      "publishedAt": "2026-12-01"
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "폴더블 디스플레이의 배면 부품 구조",
-      "url": "https://display-now.nextio.ai.kr/article/2026-12-01-foldable-rear-components",
-      "section": "특허",
-      "publishedAt": "2026-12-01"
+      "title": "증강현실용 광시야각 단층 2차원 동공확장 도파관",
+      "url": "https://display-now.nextio.ai.kr/article/2026-12-08-ar-waveguide-pupil-expansion",
+      "section": "논문",
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "커버윈도 하이브리드",
-      "url": "https://display-now.nextio.ai.kr/article/2026-12-01-hybrid-window",
+      "title": "HUD 윈도",
+      "url": "https://display-now.nextio.ai.kr/article/2026-12-08-hud-window",
       "section": "기술노트",
-      "publishedAt": "2026-12-01"
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "OLED의 광대역 반사방지를 위한 고종횡비 나노구조",
-      "url": "https://display-now.nextio.ai.kr/article/2026-12-01-parylene-antireflection-aspect-ratio",
-      "section": "논문",
-      "publishedAt": "2026-12-01"
+      "title": "폴더블 디스플레이의 다중 접기",
+      "url": "https://display-now.nextio.ai.kr/article/2026-12-08-foldable-multi-fold",
+      "section": "특허",
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "가시광용 전기 조절 가능한 엑시톤 메타원자",
-      "url": "https://display-now.nextio.ai.kr/article/2026-12-01-pedot-excitonic-metaatom",
+      "title": "유전체 국재 굴절률 정합 이합체 메타표면의 초광색영역",
+      "url": "https://display-now.nextio.ai.kr/article/2026-12-08-dimer-metasurface-color-gamut",
       "section": "논문",
-      "publishedAt": "2026-12-01"
+      "publishedAt": "2026-12-08"
     }
   ]
 }
